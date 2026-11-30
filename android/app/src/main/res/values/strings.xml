@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Video Editor Portfolio</string>
+    <string name="title_activity_main">Video Editor Portfolio</string>
+    <string name="package_name">com.aistudio.webapp</string>
+    <string name="custom_url_scheme">com.aistudio.webapp</string>
+</resources>
